@@ -183,3 +183,6 @@ dist
 
 .dev.vars
 .wrangler/
+
+# Local OAuth credentials
+config/
